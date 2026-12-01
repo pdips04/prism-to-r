@@ -57,3 +57,4 @@ fig1
 
 ggsave("figures/01_oneway_anova.png", fig1,
        width = 4, height = 4, dpi = 300)
+
